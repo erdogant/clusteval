@@ -178,11 +178,14 @@ def _dbindex_score(X, labels):
 
     db = []
     for i in range(0, len(n_cluster)):
+        ratios = []
         for j in range(0, len(n_cluster)):
             if n_cluster[j] != n_cluster[i]:
-                db.append((variances[i] + variances[j]) / euclidean(centroids[i], centroids[j]))
+                ratios.append((variances[i] + variances[j]) / euclidean(centroids[i], centroids[j]))
+        db.append(ratios)
 
-    outscore = np.max(db) / len(n_cluster)
+    # Average each cluster's similarity to its most similar other cluster.
+    outscore = np.mean(np.max(db, axis=-1))
     return(outscore)
 
 
