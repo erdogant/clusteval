@@ -1,9 +1,11 @@
-# clusteval
-<p align="center">
-  <a href="https://erdogant.github.io/clusteval">
-  <img src="https://github.com/erdogant/clusteval/blob/master/docs/figs/logo_large_2.png" width="300" />
-  </a>
-</p>
+<div align="center">
+
+<a href="https://github.com/erdogant/clusteval">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/erdogant/clusteval/master/docs/figs/logo_large_2.png">
+    <img src="https://raw.githubusercontent.com/erdogant/clusteval/master/docs/figs/logo_large_2.png" alt="clusteval logo" width="300">
+  </picture>
+</a>
 
 [![Python](https://img.shields.io/pypi/pyversions/clusteval)](https://img.shields.io/pypi/pyversions/clusteval)
 [![PyPI Version](https://img.shields.io/pypi/v/clusteval)](https://pypi.org/project/clusteval/)
@@ -17,10 +19,12 @@
 [![DOI](https://zenodo.org/badge/232915924.svg)](https://zenodo.org/badge/latestdoi/232915924)
 [![Sphinx](https://img.shields.io/badge/Sphinx-Docs-Green)](https://erdogant.github.io/clusteval/)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://erdogant.github.io/clusteval/pages/html/Documentation.html#colab-notebook)
-<!---[![Coffee](https://img.shields.io/badge/coffee-black-grey.svg)](https://erdogant.github.io/donate/?currency=USD&amount=5)-->
 
 ``clusteval`` is a python package that is developed to evaluate detected clusters and return the cluster labels that have most optimal **clustering tendency**, **Number of clusters** and **clustering quality**. Multiple evaluation strategies are implemented for the evaluation; **silhouette**, **dbindex**, and **derivative**, and four clustering methods can be used: **agglomerative**, **kmeans**, **dbscan** and **hdbscan**.
 
+</div>
+
+## Features
 
 | Feature | Description | Medium | Gumroad/Podcast |
 |--------|-------------|---|---|
