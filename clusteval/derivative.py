@@ -106,7 +106,7 @@ def fit(X, cluster='agglomerative', metric='euclidean', linkage='ward', min_clus
         Z = linkage_scipy(X, method=Param['linkage'], metric=Param['metric'])
 
     # Run over all cluster cutoffs
-    last = Z[-max_clust:, 2]
+    last = Z[-max_clust:, 2].copy()  # Copy to not change Z below
     last_rev = last[::-1]
 
     acceleration = np.diff(last, 2)  # 2nd derivative of the distances
