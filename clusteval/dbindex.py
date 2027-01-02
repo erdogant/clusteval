@@ -143,7 +143,10 @@ def fit(X, cluster='agglomerative', metric='euclidean', linkage='ward', min_clus
         clustlabx = clustlabx[Iloc, :]
         clustcutt = clustcutt[Iloc]
         idx = np.argmin(scores)
-        clustlabx = clustlabx[idx, :] - 1
+        clustlabx = clustlabx[idx, :]
+        # The labels of fcluster start at 1, those of kmeans at 0
+        if Param['cluster']!='kmeans':
+            clustlabx = clustlabx - 1
     else:
         logger.info('No clusters detected.')
         if len(clustlabx.shape)>1:
